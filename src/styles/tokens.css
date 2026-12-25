@@ -1,0 +1,72 @@
+:root {
+  /* Core palette — The Living Journal */
+  --midnight: #061230;   /* Hero, Record Wall, Footer */
+  --deep-navy: #0b1f52;  /* Body text on ivory, raised panels on dark */
+  --cobalt: #123fa6;     /* Links & interactive states on light */
+  --ivory: #f8f6f0;      /* Reading sections */
+  --white: #ffffff;      /* Text on dark */
+  --amber: #ff923a;      /* Primary action & active state, on dark only */
+  --gold: #d9a45b;       /* Rules & record marks on dark */
+  --sec-blue: #93a7d4;   /* Secondary text, on dark only */
+
+  /* Subtle rules derived strictly from palette */
+  --rule-light: rgba(11, 31, 82, 0.16);
+  --rule-light-strong: rgba(11, 31, 82, 0.34);
+  --rule-dark: rgba(217, 164, 91, 0.34);
+  --rule-dark-soft: rgba(147, 167, 212, 0.24);
+  --muted-light: #36456b; /* AA-AAA on #F8F6F0 (~8.7:1) */
+
+  /* Typography */
+  --font-display: "Playfair Display Variable", "Playfair Display", Georgia, serif;
+  --font-body: "Inter Variable", Inter, system-ui, -apple-system, sans-serif;
+
+  /* Desktop scale: 96 / 56 / 32 / 20 / 17 px */
+  --fs-hero: 6rem;       /* 96px */
+  --fs-h2: 3.5rem;       /* 56px */
+  --fs-h3: 2rem;         /* 32px */
+  --fs-lead: 1.25rem;    /* 20px */
+  --fs-body: 1.0625rem;  /* 17px */
+  --fs-small: 0.9375rem; /* 15px */
+  --fs-meta: 0.875rem;   /* 14px */
+
+  /* Spacing steps: 8, 16, 24, 48, 96, 160 px */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 48px;
+  --sp-5: 96px;
+  --sp-6: 160px;
+
+  /* Grid */
+  --grid-max: 1280px;
+  --gutter: 24px;
+  --pad-x: clamp(20px, 4vw, 48px);
+  --header-h: 64px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 180ms;
+  --t-page: 300ms;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --fs-hero: clamp(3.25rem, 8.5vw, 5.2rem);
+    --fs-h2: clamp(2.25rem, 5.5vw, 3.25rem);
+    --fs-h3: clamp(1.5rem, 3.4vw, 1.875rem);
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    /* Mobile scale: 48 / 36 / 24 / 18 / 16 px */
+    --fs-hero: 3rem;       /* 48px */
+    --fs-h2: 2.25rem;      /* 36px */
+    --fs-h3: 1.5rem;       /* 24px */
+    --fs-lead: 1.125rem;   /* 18px */
+    --fs-body: 1rem;       /* 16px */
+    --gutter: 16px;
+    --sp-5: 64px;
+    --sp-6: 96px;
+  }
+}
